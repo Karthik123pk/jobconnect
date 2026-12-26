@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>JobConnect — Find your next opportunity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#"><span class="logo">J</span> JobConnect</a>
+  <nav><a href="#jobs">Find jobs</a><a href="#how">How it works</a><button id="loginBtn" class="btn ghost">Log in</button><button id="signupBtn" class="btn primary">Create account</button><button id="logoutBtn" class="btn ghost hidden">Log out</button></nav>
+</header>
+<main>
+  <section class="hero">
+    <div><p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p><h1>Find a role where<br><span>you can grow.</span></h1><p class="lead">Explore opportunities from growing teams and take the next step in your career.</p><a class="btn primary" href="#jobs">Explore open jobs →</a></div>
+    <div class="hero-panel"><div class="panel-top"><span>JOB SEEKER SNAPSHOT</span><span class="dot"></span></div><strong>Make your<br>next move.</strong><p>Discover roles that match your skills, goals and ambition.</p><div class="fake-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>New opportunities added regularly</small></div>
+  </section>
+  <section id="how" class="how"><p class="eyebrow">SIMPLE BY DESIGN</p><h2>Your next role, in three steps</h2><div class="steps"><article><b>01</b><h3>Explore</h3><p>Search roles by title, skill or location.</p></article><article><b>02</b><h3>Apply</h3><p>Save interesting jobs and submit an application.</p></article><article><b>03</b><h3>Track</h3><p>Keep an eye on your application status.</p></article></div></section>
+  <section id="account" class="account hidden"></section>
+  <section id="dashboard" class="dashboard hidden"></section>
+  <section id="jobs" class="jobs">
+    <div class="section-head"><div><p class="eyebrow">FIND YOUR FIT</p><h2>Featured opportunities</h2></div><span id="jobCount" class="muted"></span></div>
+    <div class="search"><span>⌕</span><input id="search" placeholder="Search job title, skill or location"><select id="location"><option value="">All locations</option><option>Chennai</option><option>Bengaluru</option><option>Coimbatore</option><option>Remote</option></select></div>
+    <div id="jobList" class="job-grid"></div>
+  </section>
+</main>
+<footer><a class="brand" href="#"><span class="logo">J</span> JobConnect</a><span>Demo recruitment portal · Portfolio project</span></footer>
+<div id="toast" class="toast hidden"></div>
+<script src="app.js"></script>
+</body></html>
